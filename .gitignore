@@ -1,0 +1,5 @@
+# Comentário - Linhas que começam com # são ignoradas
+#  padrao/         # Ignora pasta "padrao" e tudo dentro
+#  *.extensao      # Ignora todos arquivos com essa extensão
+#  !importante.txt # Exceção: NÃO ignore este arquivo específico
+
